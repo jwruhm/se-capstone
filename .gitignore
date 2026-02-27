@@ -1,0 +1,27 @@
+# OS junk
+.DS_Store
+
+# Node deps
+node_modules/
+**/node_modules/
+
+# Env / secrets
+.env
+.env.*
+
+# Big datasets / generated data (your project’s data folder)
+events/
+lookup/
+**/*.json.gz
+**/*.gz
+
+# Logs / run artifacts
+**/logs/
+**/event-import-log-*.json
+**/import-results-*.json
+**/historical_runs/
+
+# Common debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
