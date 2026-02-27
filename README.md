@@ -1,8 +1,8 @@
-# se-capstone: GCS → Mixpanel import pipeline
+# se-capstone: GCS → Mixpanel import pipeline 🐻
 
-This repo contains an automated events import pipeline for a capstone dataset stored in a Google Cloud Storage (GCS) bucket. The focus is event backfill at scale: read many event files, apply consistent transformations, and import into Mixpanel quickly and repeatably.
+This repo contains an automated events import pipeline for a [capstone dataset](https://github.com/ak--47/tech-201/blob/main/capstone.md) stored in a Google Cloud Storage (GCS) bucket. The focus is event backfill at scale: scan millions of events, apply consistent transformations, and import into Mixpanel quickly and repeatably.
 
-The project scope also included a single users file. I did not automate that import because it was a one-time action. I imported the users file using the Mixpanel `mixpanel-import` UI. After importing, I automated a cleanup step to remove the `$geo_source` user property by generating `$unset` batches and sending them to the `/engage` endpoint via `curl`.
+The project scope also included a single users file. I did not automate that import because it was a one-time action. I imported the users file using the `mixpanel-import` UI (repo [here](https://github.com/ak--47/mixpanel-import)). After importing, I automated a cleanup step to remove the `$geo_source` user property by generating `$unset` batches and sending them to the `/engage` endpoint via `curl`.
 
 ## What this repo is (and isn’t)
 
