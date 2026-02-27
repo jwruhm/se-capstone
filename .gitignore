@@ -25,3 +25,10 @@ lookup/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# allow sample data to be committed
+!sample/
+!sample/**
+!sample/events/
+!sample/events/**
+.DS_Store
